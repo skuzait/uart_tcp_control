@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uart-tcp-control"
+version = "0.1.0"
+description = "Python client for the ESPHome uart_tcp_control component"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "skuza.it"}]
+keywords = ["esphome", "uart", "tcp", "serial", "meter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Networking",
+]
+
+[project.urls]
+Homepage = "https://github.com/skuzait/uart_tcp_control"
+Repository = "https://github.com/skuzait/uart_tcp_control"
+Issues = "https://github.com/skuzait/uart_tcp_control/issues"
+"ESPHome component" = "https://github.com/skuzait/esphome-uart_tcp_control"
+
+[tool.setuptools]
+packages = ["uart_tcp_control"]
