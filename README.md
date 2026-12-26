@@ -1,5 +1,9 @@
 # uart-tcp-control
 
+[![PyPI](https://img.shields.io/pypi/v/uart-tcp-control)](https://pypi.org/project/uart-tcp-control/)
+![Python](https://img.shields.io/pypi/pyversions/uart-tcp-control)
+![License](https://img.shields.io/pypi/l/uart-tcp-control)
+
 Python client library for the [`uart_tcp_control` ESPHome component](https://github.com/skuzait/esphome-uart_tcp_control).
 
 The ESPHome component exposes a raw UART-over-TCP data port and an optional control port for runtime UART framing changes. This package wraps both ports in a small stdlib-only client with a pyserial-like API.
